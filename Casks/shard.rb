@@ -8,7 +8,11 @@ cask "shard" do
   homepage "https://github.com/sherucon/Shard"
 
   depends_on arch: :arm64
-  depends_on macos: ">= :sequoia"
+  depends_on macos: :sequoia
 
   app "Shard.app"
+
+  postflight do
+    system_command "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "#{appdir}/Shard.app"]
+  end
 end
