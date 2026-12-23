@@ -1,6 +1,6 @@
 cask "shard" do
   version "0.1.0"
-  sha256 "76ac2e9a10a00c243abdc77e34d2c62f4fadeebcb9866bdb1bd5b8476e0738e8"
+  sha256 "1ad89bb3a7e7b1011092a0b74e14e8d9a3afba07f8c7f9280d4e15779e6a791e"
 
   url "https://github.com/sherucon/Shard/releases/download/app-v#{version}/Shard-#{version}-arm64.dmg"
   name "Shard"
